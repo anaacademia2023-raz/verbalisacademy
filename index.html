@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página del curso de Razonamiento Verbal para nivel secundaria. Desarrolla habilidades de comprensión lectora, análisis semántico y crítica literaria con la Docente Ana Choquehuanca.">
+    <title>Razonamiento Verbal - Docente Ana Choquehuanca</title>
+    <!-- Enlace a la hoja de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         BARRA DE NAVEGACIÓN STICKY (HEADER / NAV)
+         ========================================== -->
+    <nav class="navbar" aria-label="Menú principal">
+        <div class="container navbar-container">
+            <!-- Logo de la empresa/academia -->
+            <a href="#inicio" class="logo" aria-label="Volver al inicio">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="logo-icon">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+                <span>Verbalis<strong>Academy</strong></span>
+            </a>
+            
+            <!-- Menú de navegación -->
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#objetivos">Objetivos</a></li>
+                <li><a href="#modulos">Módulos</a></li>
+                <li><a href="#cuestionario">Cuestionario</a></li>
+                <li><a href="#practica">Práctica</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            
+            <!-- Cuadro de búsqueda -->
+            <form class="search-form" onsubmit="event.preventDefault(); alert('Búsqueda simulada para: ' + this.querySelector('input').value);" role="search">
+                <div class="search-input-wrapper">
+                    <input type="text" placeholder="Buscar temas..." aria-label="Buscar contenidos del curso">
+                    <button type="submit" aria-label="Realizar búsqueda">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+                </div>
+            </form>
+            
+            <!-- Botón menú móvil (hamburguesa) -->
+            <button class="mobile-nav-toggle" aria-label="Abrir menú de navegación" onclick="document.getElementById('nav-menu').classList.toggle('active')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+         ENCABEZADO DE PRESENTACIÓN (HERO BANNER)
+         ========================================== -->
+    <header id="inicio">
+        <div class="container header-content">
+            <div class="badge-academic">Educación Secundaria</div>
+            <!-- El <h1> incluye el título y el espacio claro del docente solicitado -->
+            <h1 id="main-title">
+                Razonamiento Verbal
+                <span class="teacher-info">Docente: <strong>Ana Choquehuanca</strong></span>
+            </h1>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         SECCIÓN INTRODUCTORIA Y OBJETIVOS (HERO)
+         ========================================== -->
+    <main class="container main-intro" id="objetivos">
+        <div class="intro-grid">
+            <!-- Tarjeta con la información de bienvenida y objetivos -->
+            <section class="intro-card" aria-labelledby="intro-heading">
+                <div class="intro-text">
+                    <h2 id="intro-heading">Bienvenida al Curso</h2>
+                    <!-- Párrafo Introductorio motivador sobre el propósito del curso -->
+                    <p>
+                        El curso de <strong>Razonamiento Verbal</strong> es un espacio diseñado para potenciar tu capacidad de análisis, interpretación y argumentación crítica. A través de este programa, explorarás el fascinante mundo del lenguaje y la semántica, fortaleciendo tu comprensión lectora, la deducción lógica y la resolución de problemas lingüísticos complejos. Desarrollarás una mente analítica y crítica preparada para responder con elocuencia y precisión a las demandas académicas de la secundaria y a los retos del entorno global. ¡El lenguaje es tu mejor herramienta de razonamiento!
+                    </p>
+                </div>
+
+                <!-- Lista Ordenada de objetivos personales de aprendizaje -->
+                <div class="objectives-box">
+                    <h3>Objetivos de Aprendizaje</h3>
+                    <ol class="objectives-list">
+                        <li>
+                            <strong>Identificar ideas principales y secundarias</strong>
+                            Analizar textos complejos de diversa índole para extraer y jerarquizar sus conceptos esenciales de forma autónoma.
+                        </li>
+                        <li>
+                            <strong>Deducir significados por contexto</strong>
+                            Descifrar vocabulario técnico, especializado o figurado interpretando las claves semánticas directas e indirectas.
+                        </li>
+                        <li>
+                            <strong>Sintetizar y organizar la información</strong>
+                            Resumir lecturas extensas estructurando mapas conceptuales que consoliden el aprendizaje de manera clara y gráfica.
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Columna de la Imagen de Referencia Principal -->
+            <section class="intro-image-area" aria-label="Imagen de portada del curso">
+                <div class="intro-image-wrapper">
+                    <!-- Imagen real libre de internet (Unsplash) con bordes suaves y sombra -->
+                    <img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?q=80&w=800&auto=format&fit=crop" 
+                         alt="Libros abiertos de estudio y lectura que simbolizan el Razonamiento Verbal" 
+                         class="course-cover-img">
+                    <div class="image-overlay-info">
+                        <span>Comprensión Lectora</span>
+                        <h4>El camino hacia el pensamiento crítico</h4>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- ==========================================
+         SECCIÓN DE 6 MÓDULOS DE APRENDIZAJE
+         ========================================== -->
+    <section class="modules-section" id="modulos" aria-labelledby="modules-heading">
+        <div class="container">
+            <div class="section-title">
+                <h2 id="modules-heading">Módulos de Aprendizaje</h2>
+                <p>Estructura modular diseñada para desarrollar destrezas cognitivas y habilidades de razonamiento lingüístico paso a paso.</p>
+            </div>
+            
+            <div class="modules-grid">
+                <!-- Módulo 1 -->
+                <article class="module-card">
+                    <div class="module-header">
+                        <div class="module-icon-box">
+                            <!-- Icono de Sinónimos/Antónimos (Letras opuestas o intercambio) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m7 16-4-4 4-4"></path>
+                                <path d="M3 12h18"></path>
+                                <path d="m17 8 4 4-4 4"></path>
+                            </svg>
+                        </div>
+                        <span class="module-number">Módulo 01</span>
+                    </div>
+                    <h3>Sinónimos y Antónimos</h3>
+                    <p>Estudio detallado de la afinidad y oposición de términos en contextos precisos. Desarrolla la amplitud y riqueza léxica.</p>
+                    <ul class="module-topics">
+                        <li>Sinonimia contextual</li>
+                        <li>Antonimia absoluta y relativa</li>
+                        <li>Matices de significado</li>
+                    </ul>
+                    <a href="https://razonamiento-verbal1.blogspot.com/2013/01/sinonimos-ejercicios-resueltos-n-7.html" target="_blank" rel="noopener noreferrer" class="module-btn">Explorar Módulo</a>
+                </article>
+
+                <!-- Módulo 2 -->
+                <article class="module-card">
+                    <div class="module-header">
+                        <div class="module-icon-box">
+                            <!-- Icono de Analogías (Conexiones o Balanza) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="6" cy="6" r="3"></circle>
+                                <circle cx="18" cy="18" r="3"></circle>
+                                <line x1="6" y1="9" x2="18" y2="15"></line>
+                                <line x1="18" y1="9" x2="6" y2="15"></line>
+                            </svg>
+                        </div>
+                        <span class="module-number">Módulo 02</span>
+                    </div>
+                    <h3>Analogías Verbales</h3>
+                    <p>Identificación de relaciones lógicas y equivalencias entre pares de palabras clave. Estimula el pensamiento asociativo.</p>
+                    <ul class="module-topics">
+                        <li>Relación de causa-efecto</li>
+                        <li>Relación de parte-todo</li>
+                        <li>Género y especie lógicos</li>
+                    </ul>
+                    <a href="https://razonamiento-verbal1.blogspot.com/2021/04/razonamiento-verbal-analogias-verbales.html" target="_blank" rel="noopener noreferrer" class="module-btn">Explorar Módulo</a>
+                </article>
+
+                <!-- Módulo 3 -->
+                <article class="module-card">
+                    <div class="module-header">
+                        <div class="module-icon-box">
+                            <!-- Icono de Oraciones Incompletas (Puzle/Espacio en blanco) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="9" y1="9" x2="15" y2="9"></line>
+                                <line x1="9" y1="13" x2="15" y2="13"></line>
+                                <line x1="9" y1="17" x2="11" y2="17"></line>
+                            </svg>
+                        </div>
+                        <span class="module-number">Módulo 03</span>
+                    </div>
+                    <h3>Oraciones Incompletas</h3>
+                    <p>Análisis sintáctico y semántico para restaurar el sentido lógico y la coherencia de enunciados inconclusos.</p>
+                    <ul class="module-topics">
+                        <li>Criterio de consistencia lógica</li>
+                        <li>Precisión gramatical</li>
+                        <li>Propiedad léxica y estilo</li>
+                    </ul>
+                    <a href="https://razonamiento-verbal1.blogspot.com/2013/02/oraciones-incompletas-ejercicios_25.html" target="_blank" rel="noopener noreferrer" class="module-btn">Explorar Módulo</a>
+                </article>
+
+                <!-- Módulo 4 -->
+                <article class="module-card">
+                    <div class="module-header">
+                        <div class="module-icon-box">
+                            <!-- Icono de Comprensión de Textos (Lupa + Libro) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                            </svg>
+                        </div>
+                        <span class="module-number">Módulo 04</span>
+                    </div>
+                    <h3>Comprensión de Textos</h3>
+                    <p>Estrategias avanzadas de lectura crítica para analizar e interpretar textos expositivos, científicos y literarios.</p>
+                    <ul class="module-topics">
+                        <li>Nivel literal y retención</li>
+                        <li>Inferencia e interpretación</li>
+                        <li>Análisis de postura y tono</li>
+                    </ul>
+                    <a href="https://razonamiento-verbal1.blogspot.com/2012/04/comprension-de-lectura-ejercicios.html" target="_blank" rel="noopener noreferrer" class="module-btn">Explorar Módulo</a>
+                </article>
+
+                <!-- Módulo 5 -->
+                <article class="module-card">
+                    <div class="module-header">
+                        <div class="module-icon-box">
+                            <!-- Icono de Conectores (Cadena/Enlace) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                            </svg>
+                        </div>
+                        <span class="module-number">Módulo 05</span>
+                    </div>
+                    <h3>Conectores Lógicos</h3>
+                    <p>Comprensión de los enlaces sintácticos que estructuran la cohesión textual y determinan el sentido de una idea.</p>
+                    <ul class="module-topics">
+                        <li>Conectores adversativos</li>
+                        <li>Relación causal y consecutiva</li>
+                        <li>Adición, orden y reformulación</li>
+                    </ul>
+                    <a href="https://razonamiento-verbal1.blogspot.com/2012/06/teoria-de-conectores-logicos.html" target="_blank" rel="noopener noreferrer" class="module-btn">Explorar Módulo</a>
+                </article>
+
+                <!-- Módulo 6 -->
+                <article class="module-card">
+                    <div class="module-header">
+                        <div class="module-icon-box">
+                            <!-- Icono de Plan de Redacción (Lista ordenada/Estructura) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="21" y1="6" x2="3" y2="6"></line>
+                                <line x1="21" y1="12" x2="9" y2="12"></line>
+                                <line x1="21" y1="18" x2="7" y2="18"></line>
+                                <path d="M3 10v4h4v-4H3z"></path>
+                            </svg>
+                        </div>
+                        <span class="module-number">Módulo 06</span>
+                    </div>
+                    <h3>Plan de Redacción</h3>
+                    <p>Reorganización coherente de ideas dispersas bajo un criterio lógico, deductivo, causal o cronológico.</p>
+                    <ul class="module-topics">
+                        <li>Método deductivo general-particular</li>
+                        <li>Orden cronológico y temporal</li>
+                        <li>Esquema de causa y solución</li>
+                    </ul>
+                    <a href="https://razonamiento-verbal1.blogspot.com/2021/08/ejercicios-de-plan-de-redaccion-con.html" target="_blank" rel="noopener noreferrer" class="module-btn">Explorar Módulo</a>
+                </article>
+
+                <!-- Módulo 7 -->
+                <article class="module-card">
+                    <div class="module-header">
+                        <div class="module-icon-box">
+                            <!-- Icono de Series Verbales (Secuencia o círculos vinculados) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M8 12h8"></path>
+                                <path d="M12 8v8"></path>
+                            </svg>
+                        </div>
+                        <span class="module-number">Módulo 07</span>
+                    </div>
+                    <h3>Series Verbales</h3>
+                    <p>Análisis del campo semántico para identificar el término que continúa o completa una secuencia de palabras afines.</p>
+                    <ul class="module-topics">
+                        <li>Relación de afinidad semántica</li>
+                        <li>Series alternas y consecutivas</li>
+                        <li>Exclusión por campo de pertenencia</li>
+                    </ul>
+                    <a href="#cuestionario" class="module-btn">Explorar Módulo</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN DE ACTIVIDAD INTERACTIVA (IFRAME)
+         ========================================== -->
+    <section class="interactive-section" id="practica" aria-labelledby="interactive-heading">
+        <div class="container">
+            <div class="section-title">
+                <h2 id="interactive-heading">Actividad Interactiva en Tiempo Real</h2>
+                <p>Pon a prueba tus conocimientos en semántica y vocabulario con esta actividad lúdica en vivo.</p>
+            </div>
+            
+            <div class="iframe-container">
+                <!-- Iframe interactivo configurado y optimizado de Educaplay -->
+                <div class="responsive-iframe-wrapper">
+                    <iframe src="https://www.educaplay.com/game/25890339-vocabulario.html" 
+                            width="795" 
+                            height="690" 
+                            frameborder="0" 
+                            allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" 
+                            allowfullscreen 
+                            title="Juego de vocabulario interactivo en Educaplay para Razonamiento Verbal">
+                    </iframe>
+                </div>
+                <div class="iframe-footer-tips">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    <span>Nota: Para una mejor experiencia, puedes jugar a pantalla completa dentro del recurso.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN DE TARJETAS DE RECURSOS (HIPERVÍNCULOS)
+         ========================================== -->
+    <section class="resources-section" id="recursos" aria-labelledby="resources-heading">
+        <div class="container">
+            <div class="section-title">
+                <h2 id="resources-heading">Recursos Digitales de Aprendizaje</h2>
+                <p>Accede a herramientas, vídeos explicativos y plataformas de práctica interactiva diseñadas para tu estudio autónomo.</p>
+            </div>
+
+            <div class="resources-grid">
+                <!-- Tarjeta 1: Wayground (Presentación Interactiva) -->
+                <article class="resource-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=600&auto=format&fit=crop" 
+                             alt="Vista previa de diapositivas digitales interactivos">
+                        <span class="card-badge">Presentación</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Wayground: Diapositivas Educativas</h3>
+                        <p>Visualiza el material gráfico e interactivo que guía las explicaciones y debates en el aula.</p>
+                        <a href="https://wayground.com/embed/presentation/618fcacfef276a001d39e0d8" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="card-link">
+                            Explorar Diapositivas en Wayground
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2: Educaplay (Actividad de Vocabulario externa) -->
+                <article class="resource-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=600&auto=format&fit=crop" 
+                             alt="Manos interactuando con una tablet en una lección interactiva">
+                        <span class="card-badge">Juego Lúdico</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Educaplay: Desafío de Léxico</h3>
+                        <p>Juego de vocabulario interactivo externo para complementar el estudio de sinónimos y definiciones en línea.</p>
+                        <a href="https://www.educaplay.com/game/25890339-vocabulario.html" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="card-link">
+                            Jugar Vocabulario en Educaplay
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3: Wordwall (Recurso Interactiva) -->
+                <article class="resource-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?q=80&w=600&auto=format&fit=crop" 
+                             alt="Preguntas y respuestas múltiples en pantalla digital">
+                        <span class="card-badge">Cuestionario</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Wordwall: Ejercicios Temáticos</h3>
+                        <p>Accede a dinámicas variadas de emparejamiento, anagramas y trivias diseñadas para fijar el vocabulario.</p>
+                        <a href="https://wordwall.net/es/resource/76433599" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="card-link">
+                            Resolver Práctica en Wordwall
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 4: Liveworksheets (Ficha Interactiva) -->
+                <article class="resource-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=80&w=600&auto=format&fit=crop" 
+                             alt="Persona tomando notas en un cuaderno en su escritorio">
+                        <span class="card-badge">Ficha Digital</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Liveworksheets: Ficha Autoevaluable</h3>
+                        <p>Desarrolla esta hoja de ejercicios interactivos en línea con corrección y retroalimentación inmediata.</p>
+                        <a href="https://www.liveworksheets.com/worksheet/es/lengua-castellana/249698" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="card-link">
+                            Completar Ficha en Liveworksheets
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 5: YouTube Video (Vídeo Tutorial) -->
+                <article class="resource-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600&auto=format&fit=crop" 
+                             alt="Formas abstractas y dinámicas que simulan un vídeo educativo">
+                        <span class="card-badge">Vídeo Clase</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>YouTube: Vídeo Clase de Apoyo</h3>
+                        <p>Mira la videolección para afianzar conceptos clave de forma visual, con ejemplos resueltos paso a paso.</p>
+                        <a href="https://youtu.be/wQkS_9Vku6E?si=oHtLKxrvX5-4J1VG" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="card-link">
+                            Ver Tutorial en YouTube
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN DE CUESTIONARIO INTERACTIVO (QUIZ)
+         ========================================== -->
+    <section class="quiz-section" id="cuestionario" aria-labelledby="quiz-heading">
+        <div class="container">
+            <div class="section-title">
+                <h2 id="quiz-heading">Desafío Evaluativo: Series Verbales</h2>
+                <p>Mide tu nivel en razonamiento y deducción semántica. Responde las 5 preguntas y obtén tu calificación al instante.</p>
+            </div>
+            
+            <div class="quiz-container">
+                <!-- Barra de Progreso y Marcador -->
+                <div class="quiz-header-info">
+                    <div class="progress-container">
+                        <span class="progress-text" id="progress-text">Pregunta 1 de 5</span>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" id="progress-bar" style="width: 20%;"></div>
+                        </div>
+                    </div>
+                    <div class="score-badge">
+                        <span>Puntos: </span>
+                        <strong id="live-score">0</strong>
+                    </div>
+                </div>
+
+                <!-- Contenedor Principal de la Pregunta Activa -->
+                <div class="question-card" id="question-card">
+                    <h3 class="question-title" id="question-title">Cargando pregunta...</h3>
+                    <div class="options-grid" id="options-grid">
+                        <!-- Botones de opción generados dinámicamente por JS -->
+                    </div>
+                </div>
+
+                <!-- Panel de Retroalimentación de Respuesta -->
+                <div class="feedback-panel" id="feedback-panel" style="display: none;">
+                    <div class="feedback-status" id="feedback-status">
+                        <!-- Icono y mensaje correcto/incorrecto -->
+                    </div>
+                    <div class="feedback-explanation">
+                        <strong>Explicación: </strong>
+                        <span id="explanation-text">...</span>
+                    </div>
+                    <button class="next-btn" id="next-btn">Siguiente Pregunta &rarr;</button>
+                </div>
+
+                <!-- Pantalla de Resultados Finales (oculta por defecto) -->
+                <div class="results-panel" id="results-panel" style="display: none;">
+                    <div class="results-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="trophy-icon">
+                            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                            <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                            <path d="M4 22h16"></path>
+                            <path d="M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34"></path>
+                            <path d="M12 2a6.3 6.3 0 0 0-6 6.3C6 11 8.5 13 12 13s6-2 6-4.7C18 4 15.6 2 12 2z"></path>
+                        </svg>
+                    </div>
+                    <h2>¡Cuestionario Completado!</h2>
+                    <p class="final-score-desc">Tu calificación obtenida es:</p>
+                    <div class="final-grade-box">
+                        <span class="final-grade" id="final-grade">00/20</span>
+                        <span class="final-percentage" id="final-percentage">0% de aciertos</span>
+                    </div>
+                    <p class="final-feedback-msg" id="final-feedback-msg">¡Buen esfuerzo! Continúa practicando.</p>
+                    <button class="restart-btn" id="restart-btn">Intentar de nuevo</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN DE CONTACTO
+         ========================================== -->
+    <section class="contact-section" id="contacto" aria-labelledby="contact-heading">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Información de contacto izquierda -->
+                <div class="contact-info-card">
+                    <h2 id="contact-heading">¿Tienes alguna duda académica?</h2>
+                    <p>Si tienes preguntas sobre los temas desarrollados, las fichas digitales o deseas asesoría personalizada, no dudes en escribir. La docente responderá a la brevedad posible.</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <div>
+                                <h4>Correo de Contacto</h4>
+                                <a href="mailto:verbalisacademy2026@gmail.com">verbalisacademy2026@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <div>
+                                <h4>Teléfono del Curso</h4>
+                                <span>999888777</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <div>
+                                <h4>Oficina Académica</h4>
+                                <span>Arequipa, Perú</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario de contacto derecha (envía a ana.academia2023@gmail.com) -->
+                <div class="contact-form-card">
+                    <form action="mailto:verbalisacademy2026@gmail.com" method="post" enctype="text/plain" class="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Nombre Completo</label>
+                            <input type="text" id="form-name" name="Nombre" placeholder="Ingresa tu nombre y apellido" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="form-email">Correo Electrónico</label>
+                            <input type="email" id="form-email" name="Email" placeholder="ejemplo@correo.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-subject">Asunto</label>
+                            <input type="text" id="form-subject" name="Asunto" placeholder="¿Sobre qué tema es tu consulta?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message">Mensaje</label>
+                            <textarea id="form-message" name="Mensaje" rows="5" placeholder="Escribe tu mensaje detalladamente aquí..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span>Enviar Mensaje</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         PIE DE PÁGINA (FOOTER ENRIQUECIDO)
+         ========================================== -->
+    <footer>
+        <div class="container footer-grid">
+            <!-- Bloque 1: Logo de la empresa/academia -->
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="logo-icon-footer">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    <span>Verbalis<strong>Academy</strong></span>
+                </div>
+                <p class="brand-slogan">Líderes en el desarrollo del pensamiento semántico y la comprensión crítica.</p>
+            </div>
+
+            <!-- Bloque 2: Menú simplificado -->
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul class="footer-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#objetivos">Objetivos</a></li>
+                    <li><a href="#modulos">Módulos</a></li>
+                    <li><a href="#practica">Práctica</a></li>
+                    <li><a href="#recursos">Recursos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <!-- Bloque 3: Información de contacto -->
+            <div class="footer-contact-info">
+                <h4>Contacto Académico</h4>
+                <ul class="footer-contact-list">
+                    <li>Docente: Ana Choquehuanca</li>
+                    <li>Nivel: Secundaria</li>
+                    <li>Email: <a href="mailto:verbalisacademy2026@gmail.com">verbalisacademy2026@gmail.com</a></li>
+                    <li>Ubicación: Arequipa, Perú</li>
+                </ul>
+            </div>
+
+            <!-- Bloque 4: Redes sociales -->
+            <div class="footer-socials">
+                <h4>Síguenos</h4>
+                <p>Mantente al día con nuestros consejos de estudio:</p>
+                <div class="social-icons">
+                    <!-- Facebook -->
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Visitar nuestra página de Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <!-- Instagram -->
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Visitar nuestro perfil de Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <!-- Twitter / X -->
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Visitar nuestro canal de Twitter">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                        </svg>
+                    </a>
+                    <!-- YouTube -->
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Visitar nuestro canal de YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Faja inferior del footer -->
+        <div class="footer-bottom-bar">
+            <div class="container footer-bottom-flex">
+                <span>&copy; 2026 Verbalis Academy. Todos los derechos reservados.</span>
+                <span>Curso desarrollado para nivel secundaria por la Docente Ana Choquehuanca.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         LÓGICA DEL CUESTIONARIO INTERACTIVO (JS)
+         ========================================== -->
+    <script>
+        // Preguntas del cuestionario sobre Series Verbales
+        const quizData = [
+            {
+                question: "¿Qué palabra continúa de forma lógica la siguiente serie verbal? <br><em>Ínclito, ilustre, insigne, ...</em>",
+                options: ["Eximio", "Indigente", "Ignaro", "Oculto"],
+                answer: 0, // Índice de "Eximio"
+                explanation: "La serie está compuesta por adjetivos sinónimos que significan sobresaliente, notable o ilustre. 'Eximio' comparte este mismo campo semántico."
+            },
+            {
+                question: "Identifica el término que completa correctamente la serie verbal: <br><em>Trigo, avena, cebada, ...</em>",
+                options: ["Cebolla", "Arroz", "Lechuga", "Manzana"],
+                answer: 1, // Índice de "Arroz"
+                explanation: "Todos los elementos indicados pertenecen al campo semántico de los cereales (gramíneas comestibles). El 'arroz' completa la serie lógicamente."
+            },
+            {
+                question: "Elige el término que completa la secuencia de relaciones analógicas: <br><em>Coche, carretera; tren, vía; avión, ...</em>",
+                options: ["Aire", "Aeropuerto", "Piloto", "Hélice"],
+                answer: 0, // Índice de "Aire"
+                explanation: "La relación es de elemento vehicular y su respectivo canal o vía física de transporte. El coche va por la carretera, el tren por la vía férrea y el avión se desplaza por el aire."
+            },
+            {
+                question: "Completa la serie verbal de pares antónimos: <br><em>Bizarro, cobarde; locuaz, callado; perspicaz, ...</em>",
+                options: ["Inteligente", "Tardo", "Sagaz", "Audaz"],
+                answer: 1, // Índice de "Tardo"
+                explanation: "La serie se estructura mediante pares de antónimos. 'Bizarro' (valiente) es antónimo de 'cobarde'; 'locuaz' es antónimo de 'callado'. Por tanto, buscamos el antónimo de 'perspicaz' (agudo de entendimiento), que es 'tardo' (lento de entendimiento)."
+            },
+            {
+                question: "Completa la serie verbal consecutiva de términos literarios: <br><em>Prólogo, introducción, prefacio, ...</em>",
+                options: ["Epílogo", "Preámbulo", "Colofón", "Índice"],
+                answer: 1, // Índice de "Preámbulo"
+                explanation: "La secuencia consta de palabras sinónimas que refieren a la sección aclaratoria preliminar de una obra literaria o discurso. 'Preámbulo' continúa coherentemente la secuencia."
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let optionSelected = false;
+
+        // Elementos del DOM
+        const questionCardEl = document.getElementById('question-card');
+        const questionTitleEl = document.getElementById('question-title');
+        const optionsGridEl = document.getElementById('options-grid');
+        const feedbackPanelEl = document.getElementById('feedback-panel');
+        const feedbackStatusEl = document.getElementById('feedback-status');
+        const explanationTextEl = document.getElementById('explanation-text');
+        const nextBtnEl = document.getElementById('next-btn');
+        const resultsPanelEl = document.getElementById('results-panel');
+        const progressTextEl = document.getElementById('progress-text');
+        const progressBarEl = document.getElementById('progress-bar');
+        const liveScoreEl = document.getElementById('live-score');
+        
+        // Elementos de resultados
+        const finalGradeEl = document.getElementById('final-grade');
+        const finalPercentageEl = document.getElementById('final-percentage');
+        const finalFeedbackMsgEl = document.getElementById('final-feedback-msg');
+        const restartBtnEl = document.getElementById('restart-btn');
+
+        // Inicializar Quiz
+        function initQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            optionSelected = false;
+            resultsPanelEl.style.display = 'none';
+            questionCardEl.style.display = 'block';
+            feedbackPanelEl.style.display = 'none';
+            liveScoreEl.textContent = '0';
+            loadQuestion();
+        }
+
+        // Cargar Pregunta
+        function loadQuestion() {
+            optionSelected = false;
+            feedbackPanelEl.style.display = 'none';
+            
+            // Actualizar progreso
+            const qNum = currentQuestionIndex + 1;
+            progressTextEl.textContent = `Pregunta ${qNum} de ${quizData.length}`;
+            progressBarEl.style.width = `${(qNum / quizData.length) * 100}%`;
+
+            // Obtener datos
+            const currentData = quizData[currentQuestionIndex];
+            questionTitleEl.innerHTML = currentData.question;
+            
+            // Limpiar opciones
+            optionsGridEl.innerHTML = '';
+            
+            // Crear botones de opción
+            currentData.options.forEach((optText, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'option-btn';
+                btn.innerHTML = `<span class="option-letter">${String.fromCharCode(65 + index)}</span> <span class="option-val">${optText}</span>`;
+                btn.onclick = () => selectOption(index, btn);
+                optionsGridEl.appendChild(btn);
+            });
+        }
+
+        // Seleccionar Opción
+        function selectOption(selectedIndex, selectedBtn) {
+            if (optionSelected) return; // Evitar clicks múltiples
+            optionSelected = true;
+            
+            const currentData = quizData[currentQuestionIndex];
+            const correctIndex = currentData.answer;
+            
+            const optionButtons = optionsGridEl.querySelectorAll('.option-btn');
+            
+            // Evaluar
+            if (selectedIndex === correctIndex) {
+                // Correcta
+                selectedBtn.classList.add('correct');
+                score++;
+                liveScoreEl.textContent = score;
+                feedbackStatusEl.className = 'feedback-status correct-status';
+                feedbackStatusEl.innerHTML = `
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span>¡Respuesta Correcta! (+4 puntos)</span>
+                `;
+            } else {
+                // Incorrecta
+                selectedBtn.classList.add('incorrect');
+                // Resaltar la correcta
+                optionButtons[correctIndex].classList.add('correct');
+                feedbackStatusEl.className = 'feedback-status incorrect-status';
+                feedbackStatusEl.innerHTML = `
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                    <span>Respuesta Incorrecta (0 puntos)</span>
+                `;
+            }
+            
+            // Deshabilitar todos los botones
+            optionButtons.forEach(btn => btn.disabled = true);
+            
+            // Mostrar explicación
+            explanationTextEl.textContent = currentData.explanation;
+            feedbackPanelEl.style.display = 'block';
+            
+            // Configurar botón Siguiente
+            if (currentQuestionIndex === quizData.length - 1) {
+                nextBtnEl.textContent = "Ver Resultados Finales";
+            } else {
+                nextBtnEl.textContent = "Siguiente Pregunta →";
+            }
+        }
+
+        // Manejar botón siguiente
+        nextBtnEl.onclick = () => {
+            if (currentQuestionIndex < quizData.length - 1) {
+                currentQuestionIndex++;
+                loadQuestion();
+            } else {
+                showFinalResults();
+            }
+        };
+
+        // Mostrar resultados
+        function showFinalResults() {
+            questionCardEl.style.display = 'none';
+            feedbackPanelEl.style.display = 'none';
+            resultsPanelEl.style.display = 'block';
+
+            // Nota sobre 20 (4 puntos cada una de las 5 preguntas)
+            const finalGrade = score * 4;
+            const percentage = (score / quizData.length) * 100;
+            
+            finalGradeEl.textContent = `${finalGrade.toString().padStart(2, '0')}/20`;
+            finalPercentageEl.textContent = `${percentage}% de aciertos`;
+
+            // Mensaje dinámico según nota
+            if (finalGrade >= 18) {
+                finalFeedbackMsgEl.className = 'final-feedback-msg success-msg';
+                finalFeedbackMsgEl.textContent = "¡Excelente nivel! Tienes un dominio extraordinario de las Series Verbales y la semántica.";
+            } else if (finalGrade >= 12) {
+                finalFeedbackMsgEl.className = 'final-feedback-msg warning-msg';
+                finalFeedbackMsgEl.textContent = "¡Buen trabajo! Tienes bases sólidas, pero puedes pulir aún más tu precisión semántica.";
+            } else {
+                finalFeedbackMsgEl.className = 'final-feedback-msg danger-msg';
+                finalFeedbackMsgEl.textContent = "¡Sigue repasando! Recuerda leer las explicaciones de cada pregunta para entender las relaciones.";
+            }
+        }
+
+        // Botón reiniciar
+        restartBtnEl.onclick = initQuiz;
+
+        // Cargar al inicio
+        document.addEventListener("DOMContentLoaded", () => {
+            initQuiz();
+        });
+    </script>
+</body>
+</html>
